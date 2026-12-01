@@ -41000,5 +41000,47 @@
   "rounds": 1,
   "synced": true,
   "version": 4
+ },
+ "20261130164952-Tel.5811/LP210/DMT-10000000/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261130_MTEL_E006_355caa95-8d5b-4931-81b2-279e4d3d5fcb.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_MTEL_E006_355caa95-8d5b-4931-81b2-279e4d3d5fcb-20261130164954.pdf"
+    },
+    {
+     "filename": "20261130_MTEL_E006_355caa95-8d5b-4931-81b2-279e4d3d5fcb_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202611/20261130_MTEL_E006_355caa95-8d5b-4931-81b2-279e4d3d5fcb_lamp1-20261130164954.pdf"
+    }
+   ],
+   "id": "20261130164952-Tel.5811/LP210/DMT-10000000/2026_en-us",
+   "publish_date": "2026-11-30T16:49:52",
+   "symbol": "MTEL",
+   "title": "Share Buyback Plan under Significant Market Volatility Conditions"
+  },
+  "cost": 0.00302023,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": 500000000000,
+   "doc_type": "plan",
+   "is_share_buyback": true,
+   "mandate_end_date": "2027-02-26",
+   "mandate_start_date": "2026-11-30",
+   "max_shares": null,
+   "notes": "Plan only, no purchases yet; maximum buyback stated as 3.06% of issued/paid-up capital with no absolute share count, and the English cover form mislabels the Rp500,000,000,000 budget as 'Estimated share buyback price' (price limit shown as 0).",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "MTEL",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
  }
 }
