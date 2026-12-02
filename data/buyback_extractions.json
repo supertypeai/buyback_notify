@@ -41042,5 +41042,55 @@
   "rounds": 1,
   "synced": true,
   "version": 4
+ },
+ "20261201165506-089/CS-L/PJK/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261201_CUAN_E006_14cbc9eb-9fe8-4ae8-a1a4-70ac7be416d5.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_CUAN_E006_14cbc9eb-9fe8-4ae8-a1a4-70ac7be416d5-20261201165507.pdf"
+    },
+    {
+     "filename": "20261201_CUAN_E006_14cbc9eb-9fe8-4ae8-a1a4-70ac7be416d5_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_CUAN_E006_14cbc9eb-9fe8-4ae8-a1a4-70ac7be416d5_lamp1-20261201165507.pdf"
+    },
+    {
+     "filename": "20261201_CUAN_E006_14cbc9eb-9fe8-4ae8-a1a4-70ac7be416d5_lamp2.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_CUAN_E006_14cbc9eb-9fe8-4ae8-a1a4-70ac7be416d5_lamp2-20261201165508.pdf"
+    },
+    {
+     "filename": "20261201_CUAN_E006_14cbc9eb-9fe8-4ae8-a1a4-70ac7be416d5_lamp3.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261201_CUAN_E006_14cbc9eb-9fe8-4ae8-a1a4-70ac7be416d5_lamp3-20261201165508.pdf"
+    }
+   ],
+   "id": "20261201165506-089/CS-L/PJK/XII/2026_en-us",
+   "publish_date": "2026-12-01T16:55:06",
+   "symbol": "CUAN",
+   "title": "Share Buyback Plan under Significant Market Volatility Conditions"
+  },
+  "cost": 0.00568125,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": 500000000000,
+   "doc_type": "plan",
+   "is_share_buyback": true,
+   "mandate_end_date": "2026-12-31",
+   "mandate_start_date": "2026-10-19",
+   "max_shares": null,
+   "notes": "This is a resubmission/amendment of the 19 Oct 2026 buyback plan disclosure made only to satisfy the new SPE-IDXNet administrative requirements; the plan terms (period 19 Oct–31 Dec 2026, budget Rp500 billion, price limit Rp1,000) are reaffirmed unchanged and no purchases are reported.",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "CUAN",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
  }
 }
