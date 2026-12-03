@@ -41092,5 +41092,47 @@
   "rounds": 1,
   "synced": true,
   "version": 4
+ },
+ "20261202195650-LECO/009/EXT/AAL/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261202_AALI_E006_9d6e872c-37a5-4471-a08f-b174d495ab0a.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_AALI_E006_9d6e872c-37a5-4471-a08f-b174d495ab0a-20261202195652.pdf"
+    },
+    {
+     "filename": "20261202_AALI_E006_9d6e872c-37a5-4471-a08f-b174d495ab0a_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261202_AALI_E006_9d6e872c-37a5-4471-a08f-b174d495ab0a_lamp1-20261202195652.pdf"
+    }
+   ],
+   "id": "20261202195650-LECO/009/EXT/AAL/XII/2026_en-us",
+   "publish_date": "2026-12-02T19:56:50",
+   "symbol": "AALI",
+   "title": "Share Buyback Plan under Significant Market Volatility Conditions"
+  },
+  "cost": 0.0029806,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": 400000000000,
+   "doc_type": "plan",
+   "is_share_buyback": true,
+   "mandate_end_date": "2027-02-28",
+   "mandate_start_date": "2026-12-03",
+   "max_shares": null,
+   "notes": "Plan only, no purchases yet; budget Rp400,000,000,000 is shown under the mislabeled English field 'Estimated share buyback price', max shares given only as a 20% cap (no absolute number), and a prior buyback (2 Oct–30 Nov 2026) is referenced in a pro forma footnote without figures.",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "AALI",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": false,
+  "version": 4
  }
 }
