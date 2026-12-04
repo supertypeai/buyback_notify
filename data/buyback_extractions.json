@@ -41134,5 +41134,47 @@
   "rounds": 1,
   "synced": false,
   "version": 4
+ },
+ "20261204112356-05-KOREKSI/CORSEC-PGP/XI/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261204_GPRA_E006_0ddcbc34-f2a3-4cd9-805d-e6704f80480b.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_GPRA_E006_0ddcbc34-f2a3-4cd9-805d-e6704f80480b-20261204112359.pdf"
+    },
+    {
+     "filename": "20261204_GPRA_E006_0ddcbc34-f2a3-4cd9-805d-e6704f80480b_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261204_GPRA_E006_0ddcbc34-f2a3-4cd9-805d-e6704f80480b_lamp1-20261204112359.pdf"
+    }
+   ],
+   "id": "20261204112356-05-KOREKSI/CORSEC-PGP/XI/2026_en-us",
+   "publish_date": "2026-12-04T11:23:56",
+   "symbol": "GPRA",
+   "title": "Share Buyback Plan under Significant Market Volatility Conditions (CORRECTION)"
+  },
+  "cost": 0.00393396,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": 40000000000,
+   "doc_type": "plan_update",
+   "is_share_buyback": true,
+   "mandate_end_date": "2027-02-23",
+   "mandate_start_date": "2026-11-23",
+   "max_shares": 333333333,
+   "notes": "Cover form schedule reads '23 November 2026 s.d. 23 November 2026' (end-date typo); the attached letter (Section A.I/E) sets the buyback period as 23 November 2026 – 23 February 2027, which is used here. This is a CORRECTION of the plan; no purchases reported.",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "GPRA",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
  }
 }
