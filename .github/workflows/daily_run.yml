@@ -54,6 +54,7 @@ jobs:
           SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
           SUPABASE_KEY: ${{ secrets.SUPABASE_KEY }}
           PROXY_URL: ${{ secrets.PROXY_URL }}
+          PYTHONUNBUFFERED: "1"
         run: python automation/treasury_sync.py ${{ vars.TREASURY_UPSERT != 'true' && '--dry-run' || '' }}
 
       - name: Commit extraction caches
