@@ -41751,5 +41751,89 @@
   "rounds": 1,
   "synced": true,
   "version": 4
+ },
+ "20261208135715-179/ERAA/CS/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261208_ERAA_E006_26aa6658-0e87-444a-9339-378478b9d5de.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ERAA_E006_26aa6658-0e87-444a-9339-378478b9d5de-20261208135717.pdf"
+    },
+    {
+     "filename": "20261208_ERAA_E006_26aa6658-0e87-444a-9339-378478b9d5de_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_ERAA_E006_26aa6658-0e87-444a-9339-378478b9d5de_lamp1-20261208135717.pdf"
+    }
+   ],
+   "id": "20261208135715-179/ERAA/CS/XII/2026_en-us",
+   "publish_date": "2026-12-08T13:57:15",
+   "symbol": "ERAA",
+   "title": "Share Buyback Plan under Significant Market Volatility Conditions"
+  },
+  "cost": 0.002872099,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": 150000000000,
+   "doc_type": "plan",
+   "is_share_buyback": true,
+   "mandate_end_date": "2027-03-08",
+   "mandate_start_date": "2026-12-09",
+   "max_shares": 797500000,
+   "notes": "Plan with no purchases yet; max_shares (797,500,000) appears only in the attached letter, not the cover form. The document's historical summary table of prior buybacks lists only share counts (no IDR values or program execution windows, and includes MESOP share withdrawals), so it is not encoded in previous_programs.",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "ERAA",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
+ },
+ "20261208182758-114/L/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261208_BUDI_E006_1fda5f72-a05e-496e-8741-06828fa733fc.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BUDI_E006_1fda5f72-a05e-496e-8741-06828fa733fc-20261208182800.pdf"
+    },
+    {
+     "filename": "20261208_BUDI_E006_1fda5f72-a05e-496e-8741-06828fa733fc_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261208_BUDI_E006_1fda5f72-a05e-496e-8741-06828fa733fc_lamp1-20261208182801.pdf"
+    }
+   ],
+   "id": "20261208182758-114/L/XII/2026_en-us",
+   "publish_date": "2026-12-08T18:27:58",
+   "symbol": "BUDI",
+   "title": "Share Buyback Plan under Significant Market Volatility Conditions"
+  },
+  "cost": 0.001608559,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": 40000000000,
+   "doc_type": "plan",
+   "is_share_buyback": true,
+   "mandate_end_date": "2027-06-30",
+   "mandate_start_date": "2026-12-09",
+   "max_shares": 200000000,
+   "notes": "Cover form mislabels Rp40.000.000.000 as 'Estimated share buyback price' (translation error); the attached letter confirms it is the buyback budget (Rp40 miliar) with a price limit of 500 and a maximum of 200.000.000 shares (<=5% of paid-up capital). No purchases disclosed (plan only).",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "BUDI",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
  }
 }
