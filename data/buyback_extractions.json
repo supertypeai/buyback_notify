@@ -33499,7 +33499,7 @@
   "guard_issues": [],
   "model": "qwen/qwen3.8-flash",
   "rounds": 1,
-  "synced": false,
+  "synced": true,
   "version": 4
  },
  "20260904154905-S.341/DIR/CSGC/IX/2026._en-us": {
@@ -41173,6 +41173,581 @@
   },
   "guard_issues": [],
   "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
+ },
+ "20261207101320-113/CPI/DIR/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc-20261207101322.pdf"
+    },
+    {
+     "filename": "20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc_lamp1-20261207101322.pdf"
+    },
+    {
+     "filename": "20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc_lamp2.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc_lamp2-20261207101322.pdf"
+    },
+    {
+     "filename": "20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc_lamp3.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc_lamp3-20261207101323.pdf"
+    },
+    {
+     "filename": "20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc_lamp4.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc_lamp4-20261207101323.pdf"
+    },
+    {
+     "filename": "20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc_lamp5.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_IGAR_E019_f4326e55-153b-40d8-9e3a-7fab306319bc_lamp5-20261207101323.pdf"
+    }
+   ],
+   "id": "20261207101320-113/CPI/DIR/XII/2026_en-us",
+   "publish_date": "2026-12-07T10:13:20",
+   "symbol": "IGAR",
+   "title": "Other Material Information or Facts Amendment and or Additional Information Disclosure to Shareholders in connection with the Change of Status from a Public Company to a Private Company and the Implementation of Share Buy Back"
+  },
+  "cost": 0.001612718,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": null,
+   "doc_type": "other",
+   "is_share_buyback": false,
+   "mandate_end_date": null,
+   "mandate_start_date": null,
+   "max_shares": null,
+   "notes": "The 'Pembelian Kembali Saham' described here is the mandatory repurchase of public shareholders' shares (155,658,180 shares at Rp1,200) in connection with the Go Private and Delisting plan, which is not an open-market share buyback program.",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "IGAR",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
+ },
+ "20261207162511-0054/CSIR/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261207_NOBU_E006_3021aae4-d176-488d-8cf9-c024b02da720.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_NOBU_E006_3021aae4-d176-488d-8cf9-c024b02da720-20261207162513.pdf"
+    },
+    {
+     "filename": "20261207_NOBU_E006_3021aae4-d176-488d-8cf9-c024b02da720_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_NOBU_E006_3021aae4-d176-488d-8cf9-c024b02da720_lamp1-20261207162513.pdf"
+    },
+    {
+     "filename": "20261207_NOBU_E006_3021aae4-d176-488d-8cf9-c024b02da720_lamp2.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_NOBU_E006_3021aae4-d176-488d-8cf9-c024b02da720_lamp2-20261207162513.pdf"
+    }
+   ],
+   "id": "20261207162511-0054/CSIR/XII/2026_en-us",
+   "publish_date": "2026-12-07T16:25:11",
+   "symbol": "NOBU",
+   "title": "Share Buyback Plan under Significant Market Volatility Conditions"
+  },
+  "cost": 0.00248533,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": 50000000000,
+   "doc_type": "plan",
+   "is_share_buyback": true,
+   "mandate_end_date": "2027-03-06",
+   "mandate_start_date": "2026-12-07",
+   "max_shares": null,
+   "notes": "Plan only, no purchases reported; maximum number of shares not given numerically (stated as not exceeding 20% of paid-up capital), and price limit listed as 0 (unspecified).",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "NOBU",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
+ },
+ "20261207180513-050/RPI-CS/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261207_PSKT_E006_7019a96c-b79a-4b82-9d06-cae11e6d14a2.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PSKT_E006_7019a96c-b79a-4b82-9d06-cae11e6d14a2-20261207180513.pdf"
+    },
+    {
+     "filename": "20261207_PSKT_E006_7019a96c-b79a-4b82-9d06-cae11e6d14a2_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_PSKT_E006_7019a96c-b79a-4b82-9d06-cae11e6d14a2_lamp1-20261207180514.pdf"
+    }
+   ],
+   "id": "20261207180513-050/RPI-CS/XII/2026_en-us",
+   "publish_date": "2026-12-07T18:05:13",
+   "symbol": "PSKT",
+   "title": "Share Buyback Plan under Significant Market Volatility Conditions"
+  },
+  "cost": 0.00199603,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": 5000000000,
+   "doc_type": "plan",
+   "is_share_buyback": true,
+   "mandate_end_date": "2027-01-26",
+   "mandate_start_date": "2026-10-27",
+   "max_shares": null,
+   "notes": "Plan only, no purchases reported; the 30,000,000 shares in the proforma EPS table is an illustrative assumption (footnote: 'asumsi jumlah saham yang dapat dibeli, dapat berubah'), not a stated maximum, and the document caps the buyback at 20% of issued capital without giving a fixed share number; budget of Rp5,000,000,000 includes transaction costs.",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "PSKT",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
+ },
+ "20261207180748-178/ERAA/CS/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261207_ERAA_E019_92c120e1-c704-4789-9504-02b5ccfc60bc.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ERAA_E019_92c120e1-c704-4789-9504-02b5ccfc60bc-20261207180750.pdf"
+    },
+    {
+     "filename": "20261207_ERAA_E019_92c120e1-c704-4789-9504-02b5ccfc60bc_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261207_ERAA_E019_92c120e1-c704-4789-9504-02b5ccfc60bc_lamp1-20261207180751.pdf"
+    }
+   ],
+   "id": "20261207180748-178/ERAA/CS/XII/2026_en-us",
+   "publish_date": "2026-12-07T18:07:48",
+   "symbol": "ERAA",
+   "title": "Other Material Information or Facts Disclosure of Information on the Results of Share Buyback of PT Erajaya Swasembada Tbk"
+  },
+  "cost": 0.00994996,
+  "escalated_from": "qwen/qwen3.8-flash",
+  "extraction": {
+   "accumulated_shares_purchased": 674381100,
+   "allocated_fund": 500000000000,
+   "doc_type": "progress_report",
+   "is_share_buyback": true,
+   "mandate_end_date": null,
+   "mandate_start_date": null,
+   "max_shares": null,
+   "notes": "Table total Nilai Transaksi is Rp365,662,100,400; the letter's Rp366,099,242,853 includes Rp437,142,453 transaction fees.",
+   "previous_programs": [],
+   "remaining_budget": 133900757147,
+   "report_as_of_date": "2026-12-04",
+   "stated_total_shares": 674381100,
+   "stated_total_value": 365662100400,
+   "symbol": "ERAA",
+   "transactions": [
+    {
+     "average_price": 570.0,
+     "date": "2026-09-07",
+     "percentage_of_shares": null,
+     "remaining_budget": 498744500216,
+     "share_amount": 2200000,
+     "value": 1254000000
+    },
+    {
+     "average_price": 590.2,
+     "date": "2026-09-16",
+     "percentage_of_shares": null,
+     "remaining_budget": 447408265900,
+     "share_amount": 86876700,
+     "value": 51274998000
+    },
+    {
+     "average_price": 622.16,
+     "date": "2026-09-18",
+     "percentage_of_shares": null,
+     "remaining_budget": 440182634368,
+     "share_amount": 11600000,
+     "value": 7217000000
+    },
+    {
+     "average_price": 615.0,
+     "date": "2026-09-21",
+     "percentage_of_shares": null,
+     "remaining_budget": 438951163288,
+     "share_amount": 2000000,
+     "value": 1230000000
+    },
+    {
+     "average_price": 608.15,
+     "date": "2026-09-22",
+     "percentage_of_shares": null,
+     "remaining_budget": 429391744875,
+     "share_amount": 15700000,
+     "value": 9548000000
+    },
+    {
+     "average_price": 605.0,
+     "date": "2026-09-23",
+     "percentage_of_shares": null,
+     "remaining_budget": 428483159504,
+     "share_amount": 1500000,
+     "value": 907500000
+    },
+    {
+     "average_price": 605.0,
+     "date": "2026-09-24",
+     "percentage_of_shares": null,
+     "remaining_budget": 427556281282,
+     "share_amount": 1530200,
+     "value": 925771000
+    },
+    {
+     "average_price": 604.29,
+     "date": "2026-09-25",
+     "percentage_of_shares": null,
+     "remaining_budget": 416545128215,
+     "share_amount": 18200000,
+     "value": 10998000000
+    },
+    {
+     "average_price": 593.36,
+     "date": "2026-09-29",
+     "percentage_of_shares": null,
+     "remaining_budget": 415059954068,
+     "share_amount": 2500000,
+     "value": 1483400000
+    },
+    {
+     "average_price": 595.0,
+     "date": "2026-09-30",
+     "percentage_of_shares": null,
+     "remaining_budget": 405171144392,
+     "share_amount": 16600000,
+     "value": 9877000000
+    },
+    {
+     "average_price": 582.5,
+     "date": "2026-10-01",
+     "percentage_of_shares": null,
+     "remaining_budget": 402255161041,
+     "share_amount": 5000000,
+     "value": 2912500000
+    },
+    {
+     "average_price": 583.15,
+     "date": "2026-10-02",
+     "percentage_of_shares": null,
+     "remaining_budget": 399106963292,
+     "share_amount": 5392200,
+     "value": 3144437000
+    },
+    {
+     "average_price": 610.0,
+     "date": "2026-10-07",
+     "percentage_of_shares": null,
+     "remaining_budget": 396969409832,
+     "share_amount": 3500000,
+     "value": 2135000000
+    },
+    {
+     "average_price": 606.43,
+     "date": "2026-10-08",
+     "percentage_of_shares": null,
+     "remaining_budget": 392719332812,
+     "share_amount": 7000000,
+     "value": 4245000000
+    },
+    {
+     "average_price": 595.0,
+     "date": "2026-10-09",
+     "percentage_of_shares": null,
+     "remaining_budget": 391758688252,
+     "share_amount": 1612600,
+     "value": 959497000
+    },
+    {
+     "average_price": 620.0,
+     "date": "2026-10-13",
+     "percentage_of_shares": null,
+     "remaining_budget": 390827575972,
+     "share_amount": 1500000,
+     "value": 930000000
+    },
+    {
+     "average_price": 622.44,
+     "date": "2026-10-14",
+     "percentage_of_shares": null,
+     "remaining_budget": 386278328570,
+     "share_amount": 7300000,
+     "value": 4543813000
+    },
+    {
+     "average_price": 610.0,
+     "date": "2026-10-15",
+     "percentage_of_shares": null,
+     "remaining_budget": 382613951210,
+     "share_amount": 6000000,
+     "value": 3660000000
+    },
+    {
+     "average_price": 525.0,
+     "date": "2026-10-16",
+     "percentage_of_shares": null,
+     "remaining_budget": 332679305440,
+     "share_amount": 95000000,
+     "value": 49875000000
+    },
+    {
+     "average_price": 490.0,
+     "date": "2026-10-19",
+     "percentage_of_shares": null,
+     "remaining_budget": 288526561840,
+     "share_amount": 90000000,
+     "value": 44100000000
+    },
+    {
+     "average_price": 518.76,
+     "date": "2026-10-20",
+     "percentage_of_shares": null,
+     "remaining_budget": 285150573981,
+     "share_amount": 6500000,
+     "value": 3371955000
+    },
+    {
+     "average_price": 554.71,
+     "date": "2026-10-21",
+     "percentage_of_shares": null,
+     "remaining_budget": 278430565451,
+     "share_amount": 12100000,
+     "value": 6711981000
+    },
+    {
+     "average_price": 573.75,
+     "date": "2026-10-22",
+     "percentage_of_shares": null,
+     "remaining_budget": 277281693040,
+     "share_amount": 2000000,
+     "value": 1147500000
+    },
+    {
+     "average_price": 574.96,
+     "date": "2026-10-23",
+     "percentage_of_shares": null,
+     "remaining_budget": 272100880689,
+     "share_amount": 9000000,
+     "value": 5174623500
+    },
+    {
+     "average_price": 565.0,
+     "date": "2026-10-26",
+     "percentage_of_shares": null,
+     "remaining_budget": 269838177729,
+     "share_amount": 4000000,
+     "value": 2260000000
+    },
+    {
+     "average_price": 561.0,
+     "date": "2026-10-27",
+     "percentage_of_shares": null,
+     "remaining_budget": 268434001351,
+     "share_amount": 2500000,
+     "value": 1402500000
+    },
+    {
+     "average_price": 539.0,
+     "date": "2026-10-28",
+     "percentage_of_shares": null,
+     "remaining_budget": 259529864727,
+     "share_amount": 16500000,
+     "value": 8893500000
+    },
+    {
+     "average_price": 517.91,
+     "date": "2026-10-29",
+     "percentage_of_shares": null,
+     "remaining_budget": 223388692454,
+     "share_amount": 69700000,
+     "value": 36098000000
+    },
+    {
+     "average_price": 480.89,
+     "date": "2026-10-30",
+     "percentage_of_shares": null,
+     "remaining_budget": 206537272431,
+     "share_amount": 35000000,
+     "value": 16831289800
+    },
+    {
+     "average_price": 482.18,
+     "date": "2026-11-02",
+     "percentage_of_shares": null,
+     "remaining_budget": 206006240575,
+     "share_amount": 1100000,
+     "value": 530397500
+    },
+    {
+     "average_price": 472.0,
+     "date": "2026-11-03",
+     "percentage_of_shares": null,
+     "remaining_budget": 205013855100,
+     "share_amount": 2100000,
+     "value": 991200000
+    },
+    {
+     "average_price": 471.83,
+     "date": "2026-11-04",
+     "percentage_of_shares": null,
+     "remaining_budget": 203974588823,
+     "share_amount": 2200000,
+     "value": 1038024800
+    },
+    {
+     "average_price": 481.43,
+     "date": "2026-11-06",
+     "percentage_of_shares": null,
+     "remaining_budget": 203637185771,
+     "share_amount": 700000,
+     "value": 337000000
+    },
+    {
+     "average_price": 485.6,
+     "date": "2026-11-09",
+     "percentage_of_shares": null,
+     "remaining_budget": 202421733827,
+     "share_amount": 2500000,
+     "value": 1214000000
+    },
+    {
+     "average_price": 487.1,
+     "date": "2026-11-10",
+     "percentage_of_shares": null,
+     "remaining_budget": 201690209167,
+     "share_amount": 1500000,
+     "value": 730650800
+    },
+    {
+     "average_price": 479.48,
+     "date": "2026-11-11",
+     "percentage_of_shares": null,
+     "remaining_budget": 201042134995,
+     "share_amount": 1350000,
+     "value": 647300000
+    },
+    {
+     "average_price": 521.0,
+     "date": "2026-11-18",
+     "percentage_of_shares": null,
+     "remaining_budget": 198434019415,
+     "share_amount": 5000000,
+     "value": 2605000000
+    },
+    {
+     "average_price": 535.0,
+     "date": "2026-11-20",
+     "percentage_of_shares": null,
+     "remaining_budget": 196191459975,
+     "share_amount": 4000000,
+     "value": 2140000000
+    },
+    {
+     "average_price": 535.0,
+     "date": "2026-11-23",
+     "percentage_of_shares": null,
+     "remaining_budget": 195220180255,
+     "share_amount": 2000000,
+     "value": 1070000000
+    },
+    {
+     "average_price": 520.83,
+     "date": "2026-11-24",
+     "percentage_of_shares": null,
+     "remaining_budget": 192091443701,
+     "share_amount": 6000000,
+     "value": 3125000000
+    },
+    {
+     "average_price": 516.67,
+     "date": "2026-11-25",
+     "percentage_of_shares": null,
+     "remaining_budget": 190539589901,
+     "share_amount": 3000000,
+     "value": 1550000000
+    },
+    {
+     "average_price": 502.18,
+     "date": "2026-11-26",
+     "percentage_of_shares": null,
+     "remaining_budget": 189383909358,
+     "share_amount": 2298600,
+     "value": 1154300000
+    },
+    {
+     "average_price": 512.5,
+     "date": "2026-11-27",
+     "percentage_of_shares": null,
+     "remaining_budget": 187331457558,
+     "share_amount": 4000000,
+     "value": 2050000000
+    },
+    {
+     "average_price": 520.0,
+     "date": "2026-11-30",
+     "percentage_of_shares": null,
+     "remaining_budget": 186810835638,
+     "share_amount": 1000000,
+     "value": 520000000
+    },
+    {
+     "average_price": 544.84,
+     "date": "2026-12-01",
+     "percentage_of_shares": null,
+     "remaining_budget": 137117061252,
+     "share_amount": 91100000,
+     "value": 49634500000
+    },
+    {
+     "average_price": 527.5,
+     "date": "2026-12-02",
+     "percentage_of_shares": null,
+     "remaining_budget": 136060799472,
+     "share_amount": 2000000,
+     "value": 1055000000
+    },
+    {
+     "average_price": 518.07,
+     "date": "2026-12-03",
+     "percentage_of_shares": null,
+     "remaining_budget": 135427581047,
+     "share_amount": 1220800,
+     "value": 632462000
+    },
+    {
+     "average_price": 508.33,
+     "date": "2026-12-04",
+     "percentage_of_shares": null,
+     "remaining_budget": 133900757147,
+     "share_amount": 3000000,
+     "value": 1525000000
+    }
+   ],
+   "type": "json_object",
+   "utilized_fund": 366099242853
+  },
+  "guard_issues": [],
+  "model": "~deepseek/deepseek-flash-latest",
   "rounds": 1,
   "synced": true,
   "version": 4
