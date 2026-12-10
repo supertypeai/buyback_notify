@@ -41835,5 +41835,97 @@
   "rounds": 1,
   "synced": true,
   "version": 4
+ },
+ "20261209195550-30/BREN/BOD/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261209_BREN_E019_bbe63eb3-111b-4ebe-bff9-11d943aa54e3.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BREN_E019_bbe63eb3-111b-4ebe-bff9-11d943aa54e3-20261209195552.pdf"
+    },
+    {
+     "filename": "20261209_BREN_E019_bbe63eb3-111b-4ebe-bff9-11d943aa54e3_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261209_BREN_E019_bbe63eb3-111b-4ebe-bff9-11d943aa54e3_lamp1-20261209195552.pdf"
+    }
+   ],
+   "id": "20261209195550-30/BREN/BOD/XII/2026_en-us",
+   "publish_date": "2026-12-09T19:55:50",
+   "symbol": "BREN",
+   "title": "Other Material Information or Facts Termination of Share Buyback Period"
+  },
+  "cost": 0.00193136,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": 1000000000000,
+   "doc_type": "termination",
+   "is_share_buyback": true,
+   "mandate_end_date": "2026-12-09",
+   "mandate_start_date": "2026-10-19",
+   "max_shares": null,
+   "notes": "Termination notice: buyback originally planned 19-Oct-2026 to 31-Dec-2026 (max Rp 1 trillion) ceased early on 9-Dec-2026 to adjust period/funds per OJK Letter S-137/D.04/2026; no purchase transactions or totals are printed in the letter.",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "BREN",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
+ },
+ "20261210070844-31/BREN/BOD/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261210_BREN_E006_47cf4ceb-2f95-4bb8-9ac9-eeb7bed5fb00.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BREN_E006_47cf4ceb-2f95-4bb8-9ac9-eeb7bed5fb00-20261210070846.pdf"
+    },
+    {
+     "filename": "20261210_BREN_E006_47cf4ceb-2f95-4bb8-9ac9-eeb7bed5fb00_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BREN_E006_47cf4ceb-2f95-4bb8-9ac9-eeb7bed5fb00_lamp1-20261210070846.pdf"
+    },
+    {
+     "filename": "20261210_BREN_E006_47cf4ceb-2f95-4bb8-9ac9-eeb7bed5fb00_lamp2.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BREN_E006_47cf4ceb-2f95-4bb8-9ac9-eeb7bed5fb00_lamp2-20261210070847.pdf"
+    },
+    {
+     "filename": "20261210_BREN_E006_47cf4ceb-2f95-4bb8-9ac9-eeb7bed5fb00_lamp3.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261210_BREN_E006_47cf4ceb-2f95-4bb8-9ac9-eeb7bed5fb00_lamp3-20261210070847.pdf"
+    }
+   ],
+   "id": "20261210070844-31/BREN/BOD/XII/2026_en-us",
+   "publish_date": "2026-12-10T07:08:44",
+   "symbol": "BREN",
+   "title": "Share Buyback Plan under Significant Market Volatility Conditions"
+  },
+  "cost": 0.001940113,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": 2000000000000,
+   "doc_type": "plan",
+   "is_share_buyback": true,
+   "mandate_end_date": "2027-02-28",
+   "mandate_start_date": "2026-12-10",
+   "max_shares": null,
+   "notes": "Plan announcement only; no purchases yet. Budget Rp2 trillion with a price cap of Rp4,200/share, but no maximum share count is stated.",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "BREN",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": false,
+  "version": 4
  }
 }
