@@ -41927,5 +41927,93 @@
   "rounds": 1,
   "synced": true,
   "version": 4
+ },
+ "20261211104430-121/CPI/DIR/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261211_IGAR_E019_182ae8cb-5627-4d36-baa2-d8911f26fcc1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_IGAR_E019_182ae8cb-5627-4d36-baa2-d8911f26fcc1-20261211104432.pdf"
+    },
+    {
+     "filename": "20261211_IGAR_E019_182ae8cb-5627-4d36-baa2-d8911f26fcc1_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_IGAR_E019_182ae8cb-5627-4d36-baa2-d8911f26fcc1_lamp1-20261211104432.pdf"
+    },
+    {
+     "filename": "20261211_IGAR_E019_182ae8cb-5627-4d36-baa2-d8911f26fcc1_lamp2.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_IGAR_E019_182ae8cb-5627-4d36-baa2-d8911f26fcc1_lamp2-20261211104433.pdf"
+    }
+   ],
+   "id": "20261211104430-121/CPI/DIR/XII/2026_en-us",
+   "publish_date": "2026-12-11T10:44:30",
+   "symbol": "IGAR",
+   "title": "Other Material Information or Facts Amendment and or Additional Information Disclosure to Shareholders in connection with the Change of Status from a Public Company to a Private Company and the Implementation of Share Buy Back"
+  },
+  "cost": 0.0014379,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": null,
+   "doc_type": "other",
+   "is_share_buyback": false,
+   "mandate_end_date": "2027-02-03",
+   "mandate_start_date": "2026-12-10",
+   "max_shares": 155658180,
+   "notes": "The 'buyback' is offered to public shareholders in connection with the company's change of status from public to private (delisting/go-private), which per the rules is not a share buyback program; no purchases reported and no total budget stated.",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "IGAR",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
+ },
+ "20261211164615-058/IR-FIN/AHI/12/26_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261211_ACES_E006_9d20ec4f-5175-4120-a79a-e1d585e155ad.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ACES_E006_9d20ec4f-5175-4120-a79a-e1d585e155ad-20261211164617.pdf"
+    },
+    {
+     "filename": "20261211_ACES_E006_9d20ec4f-5175-4120-a79a-e1d585e155ad_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261211_ACES_E006_9d20ec4f-5175-4120-a79a-e1d585e155ad_lamp1-20261211164618.pdf"
+    }
+   ],
+   "id": "20261211164615-058/IR-FIN/AHI/12/26_en-us",
+   "publish_date": "2026-12-11T16:46:15",
+   "symbol": "ACES",
+   "title": "Share Buyback Plan under Significant Market Volatility Conditions"
+  },
+  "cost": 0.001557719478,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": 200000000000,
+   "doc_type": "plan",
+   "is_share_buyback": true,
+   "mandate_end_date": "2027-03-12",
+   "mandate_start_date": "2026-12-14",
+   "max_shares": 514000000,
+   "notes": "",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "ACES",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
  }
 }
