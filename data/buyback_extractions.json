@@ -42015,5 +42015,47 @@
   "rounds": 1,
   "synced": true,
   "version": 4
+ },
+ "20261215095949-114R/L/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261215_BUDI_E006_c56a563b-79ba-4157-b3da-f07d7345fe4c.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUDI_E006_c56a563b-79ba-4157-b3da-f07d7345fe4c-20261215095951.pdf"
+    },
+    {
+     "filename": "20261215_BUDI_E006_c56a563b-79ba-4157-b3da-f07d7345fe4c_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261215_BUDI_E006_c56a563b-79ba-4157-b3da-f07d7345fe4c_lamp1-20261215095951.pdf"
+    }
+   ],
+   "id": "20261215095949-114R/L/XII/2026_en-us",
+   "publish_date": "2026-12-15T09:59:49",
+   "symbol": "BUDI",
+   "title": "Share Buyback Plan under Significant Market Volatility Conditions (CORRECTION)"
+  },
+  "cost": 0.00226211,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": 40000000000,
+   "doc_type": "plan_update",
+   "is_share_buyback": true,
+   "mandate_end_date": "2027-03-08",
+   "mandate_start_date": "2026-12-09",
+   "max_shares": 200000000,
+   "notes": "Correction of the 08-Dec-2026 buyback plan; the attached letter adds max shares (200,000,000) and nominal-value estimate (Rp25bn) not on the cover form, and the English cover form mislabels the Rp40bn budget as 'Estimated share buyback price'. No purchases reported yet.",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "BUDI",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
  }
 }
