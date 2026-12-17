@@ -34117,7 +34117,7 @@
   "guard_issues": [],
   "model": "qwen/qwen3.8-flash",
   "rounds": 1,
-  "synced": false,
+  "synced": true,
   "version": 4
  },
  "20260917173715-156/MBM-JKT/CORSEC/IX/2026_en-us": {
@@ -34909,7 +34909,7 @@
   "guard_issues": [],
   "model": "qwen/qwen3.8-flash",
   "rounds": 1,
-  "synced": false,
+  "synced": true,
   "version": 4
  },
  "20260930192702-351/CORP/9981/IX/26_en-us": {
@@ -42049,6 +42049,132 @@
    "stated_total_shares": null,
    "stated_total_value": null,
    "symbol": "BUDI",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
+ },
+ "20261217110911-063/DIR/Srt-MGU/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261217_FOLK_E006_a1a9509f-9cab-412d-a1a6-89e6e000760a.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_FOLK_E006_a1a9509f-9cab-412d-a1a6-89e6e000760a-20261217110913.pdf"
+    },
+    {
+     "filename": "20261217_FOLK_E006_a1a9509f-9cab-412d-a1a6-89e6e000760a_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_FOLK_E006_a1a9509f-9cab-412d-a1a6-89e6e000760a_lamp1-20261217110913.pdf"
+    }
+   ],
+   "id": "20261217110911-063/DIR/Srt-MGU/XII/2026_en-us",
+   "publish_date": "2026-12-17T11:09:11",
+   "symbol": "FOLK",
+   "title": "Share Buyback Plan under Significant Market Volatility Conditions"
+  },
+  "cost": 0.00232427,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": 20000000000,
+   "doc_type": "plan",
+   "is_share_buyback": true,
+   "mandate_end_date": "2027-03-17",
+   "mandate_start_date": "2026-12-18",
+   "max_shares": 200000000,
+   "notes": "",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "FOLK",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
+ },
+ "20261217145521-195/CS-OJK/SMN/XII/26_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261217_TOWR_E019_ced8af8a-975b-4653-92d8-510318c22490.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_TOWR_E019_ced8af8a-975b-4653-92d8-510318c22490-20261217145524.pdf"
+    },
+    {
+     "filename": "20261217_TOWR_E019_ced8af8a-975b-4653-92d8-510318c22490_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_TOWR_E019_ced8af8a-975b-4653-92d8-510318c22490_lamp1-20261217145525.pdf"
+    }
+   ],
+   "id": "20261217145521-195/CS-OJK/SMN/XII/26_en-us",
+   "publish_date": "2026-12-17T14:55:21",
+   "symbol": "TOWR",
+   "title": "Other Material Information or Facts Early Termination of the Share Buyback Program under Significantly Fluctuating Market Conditions by PT Sarana Menara Nusantara Tbk"
+  },
+  "cost": 0.00213208,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": null,
+   "doc_type": "termination",
+   "is_share_buyback": true,
+   "mandate_end_date": "2026-12-17",
+   "mandate_start_date": null,
+   "max_shares": null,
+   "notes": "Termination notice only; no transaction table, allocated fund, max shares or totals are disclosed. Original buyback plan was disclosed on 30 Sep 2026 with a scheduled end date of 30 Dec 2026, terminated early at the end of the second trading session on 17 Dec 2026.",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "TOWR",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
+ },
+ "20261217204224-220/MBM-JKT/CORSEC/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261217_MBMA_E019_2726ab08-7c76-4e0e-abda-f0f6e53bc831.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_MBMA_E019_2726ab08-7c76-4e0e-abda-f0f6e53bc831-20261217204226.pdf"
+    },
+    {
+     "filename": "20261217_MBMA_E019_2726ab08-7c76-4e0e-abda-f0f6e53bc831_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261217_MBMA_E019_2726ab08-7c76-4e0e-abda-f0f6e53bc831_lamp1-20261217204226.pdf"
+    }
+   ],
+   "id": "20261217204224-220/MBM-JKT/CORSEC/XII/2026_en-us",
+   "publish_date": "2026-12-17T20:42:24",
+   "symbol": "MBMA",
+   "title": "Other Material Information or Facts Completion of the Share Buyback Period under Significantly Fluctuating Market Conditions of PT Merdeka Battery Materials Tbk"
+  },
+  "cost": 0.00174181,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": null,
+   "doc_type": "final_report",
+   "is_share_buyback": true,
+   "mandate_end_date": "2026-12-16",
+   "mandate_start_date": "2026-09-17",
+   "max_shares": null,
+   "notes": "Document is a completion notice for the buyback period 17 Sep 2026 - 16 Dec 2026; the referenced attachment containing the transaction table is not included in the provided pages, so no shares, prices, budget or totals are stated.",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": "2026-12-16",
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "MBMA",
    "transactions": [],
    "utilized_fund": null
   },
