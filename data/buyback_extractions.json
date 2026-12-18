@@ -42183,5 +42183,47 @@
   "rounds": 1,
   "synced": true,
   "version": 4
+ },
+ "20261218145822-063a/DIR/Srt-MGU/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261218_FOLK_E019_67e580da-4036-4f60-8296-2dfd3e961ed8.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_FOLK_E019_67e580da-4036-4f60-8296-2dfd3e961ed8-20261218145824.pdf"
+    },
+    {
+     "filename": "20261218_FOLK_E019_67e580da-4036-4f60-8296-2dfd3e961ed8_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261218_FOLK_E019_67e580da-4036-4f60-8296-2dfd3e961ed8_lamp1-20261218145824.pdf"
+    }
+   ],
+   "id": "20261218145822-063a/DIR/Srt-MGU/XII/2026_en-us",
+   "publish_date": "2026-12-18T14:58:22",
+   "symbol": "FOLK",
+   "title": "Other Material Information or Facts advertised Information on Shares Buyback"
+  },
+  "cost": 0.00170974,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": null,
+   "doc_type": "other",
+   "is_share_buyback": true,
+   "mandate_end_date": null,
+   "mandate_start_date": null,
+   "max_shares": null,
+   "notes": "This filing is only a proof of advertisement (bukti iklan) showing the FOLK share buyback plan was published on the company and IDX websites; it contains no plan parameters (period, budget, max shares) or transaction data.",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "FOLK",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
  }
 }
