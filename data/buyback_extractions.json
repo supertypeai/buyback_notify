@@ -42225,5 +42225,47 @@
   "rounds": 1,
   "synced": true,
   "version": 4
+ },
+ "20261221180358-055/CORSEC-ECII/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261221_ECII_E019_36d89bba-c51c-4f74-a376-447835655ef0.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_ECII_E019_36d89bba-c51c-4f74-a376-447835655ef0-20261221180400.pdf"
+    },
+    {
+     "filename": "20261221_ECII_E019_36d89bba-c51c-4f74-a376-447835655ef0_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261221_ECII_E019_36d89bba-c51c-4f74-a376-447835655ef0_lamp1-20261221180403.pdf"
+    }
+   ],
+   "id": "20261221180358-055/CORSEC-ECII/XII/2026_en-us",
+   "publish_date": "2026-12-21T18:03:58",
+   "symbol": "ECII",
+   "title": "Other Material Information or Facts Plan for the Transfer of Treasury Shares"
+  },
+  "cost": 0.00224156,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": null,
+   "doc_type": "other",
+   "is_share_buyback": false,
+   "mandate_end_date": null,
+   "mandate_start_date": null,
+   "max_shares": null,
+   "notes": "Document is a plan to transfer/sell 119,451,195 treasury shares (8.95%) acquired from a prior buyback, via BEI/outside BEI from 30 Dec 2026 to 31 Mar 2027; not a new buyback.",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "ECII",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
  }
 }
