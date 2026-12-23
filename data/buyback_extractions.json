@@ -42267,5 +42267,89 @@
   "rounds": 1,
   "synced": true,
   "version": 4
+ },
+ "20261223105516-05-KOREKSI.2/CORSEC-PGP/XI/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261223_GPRA_E006_82576d95-0306-4baa-9c33-a322fe0c6172.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_GPRA_E006_82576d95-0306-4baa-9c33-a322fe0c6172-20261223105517.pdf"
+    },
+    {
+     "filename": "20261223_GPRA_E006_82576d95-0306-4baa-9c33-a322fe0c6172_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_GPRA_E006_82576d95-0306-4baa-9c33-a322fe0c6172_lamp1-20261223105518.pdf"
+    }
+   ],
+   "id": "20261223105516-05-KOREKSI.2/CORSEC-PGP/XI/2026_en-us",
+   "publish_date": "2026-12-23T10:55:16",
+   "symbol": "GPRA",
+   "title": "Share Buyback Plan under Significant Market Volatility Conditions (CORRECTION)"
+  },
+  "cost": 0.00380518,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": 40000000000,
+   "doc_type": "plan_update",
+   "is_share_buyback": true,
+   "mandate_end_date": "2027-02-23",
+   "mandate_start_date": "2026-11-23",
+   "max_shares": 333333333,
+   "notes": "Correction of the buyback plan; document states it is published on 23 November 2026 with buyback period 23 Nov 2026 - 23 Feb 2027, while the IDX metadata publish date is 2026-12-23 (discrepancy noted); no purchases reported.",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "GPRA",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
+ },
+ "20261223120439-298/LCM-DOC/CAP/XII/2026_en-us": {
+  "announcement": {
+   "attachments": [
+    {
+     "filename": "20261223_TPIA_E019_0c4d47df-e937-49a0-8cfe-c58c03618342.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_TPIA_E019_0c4d47df-e937-49a0-8cfe-c58c03618342-20261223120440.pdf"
+    },
+    {
+     "filename": "20261223_TPIA_E019_0c4d47df-e937-49a0-8cfe-c58c03618342_lamp1.pdf",
+     "url": "https://www.idx.co.id/StaticData/NewsAndAnnouncement/ANNOUNCEMENTSTOCK/From_EREP/202612/20261223_TPIA_E019_0c4d47df-e937-49a0-8cfe-c58c03618342_lamp1-20261223120441.pdf"
+    }
+   ],
+   "id": "20261223120439-298/LCM-DOC/CAP/XII/2026_en-us",
+   "publish_date": "2026-12-23T12:04:39",
+   "symbol": "TPIA",
+   "title": "Other Material Information or Facts Disclosure of Information regarding Other Material Information or Facts Regarding the Termination of Share Buyback Period"
+  },
+  "cost": 0.0019533,
+  "extraction": {
+   "accumulated_shares_purchased": null,
+   "allocated_fund": 2000000000000,
+   "doc_type": "termination",
+   "is_share_buyback": true,
+   "mandate_end_date": "2026-12-23",
+   "mandate_start_date": "2026-10-29",
+   "max_shares": 1600000000,
+   "notes": "Termination notice: the buyback originally planned for 29 Oct 2026–28 Jan 2027 was ended early on 23 Dec 2026; no transaction details or realized results are disclosed in the document.",
+   "previous_programs": [],
+   "remaining_budget": null,
+   "report_as_of_date": null,
+   "stated_total_shares": null,
+   "stated_total_value": null,
+   "symbol": "TPIA",
+   "transactions": [],
+   "utilized_fund": null
+  },
+  "guard_issues": [],
+  "model": "qwen/qwen3.8-flash",
+  "rounds": 1,
+  "synced": true,
+  "version": 4
  }
 }
